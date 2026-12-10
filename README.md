@@ -2,6 +2,8 @@
 
 > 一个可直接复用的**后台管理系统脚手架**：FastAPI + SQLAdmin + JWT 认证 + RBAC 角色权限（按动作/资源细粒度校验）。做过真实业务，权限模型经过实战检验。
 
+![产品展示](screenshots/product.png)
+
 ## 核心功能
 
 | 模块 | 能力 | 亮点 |
@@ -39,3 +41,10 @@ Python · FastAPI · SQLAdmin · SQLAlchemy · JWT · RBAC
 
 ---
 *本项目为作品集展示，完整代码与商业授权请联系。*
+
+### 联系我
+
+📧 邮箱：**942233@qq.com** · 💬 微信：扫码（手机/微信同号 19339990990）
+
+<img src="screenshots/wechat-qrcode.jpg" alt="微信二维码" width="180">
+
