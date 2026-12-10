@@ -2,7 +2,9 @@
 
 > 一个可直接复用的**后台管理系统脚手架**：FastAPI + SQLAdmin + JWT 认证 + RBAC 角色权限（按动作/资源细粒度校验）。做过真实业务，权限模型经过实战检验。
 
-![产品展示](screenshots/product.png)
+![管理后台真实截图](screenshots/product.png)
+
+> 截图来自真实测试站点 `demo01.admin.tatagogo.com` 的登录后首页。
 
 ## 核心功能
 
